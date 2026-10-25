@@ -78,8 +78,8 @@
 
 ### ⚙️ Github Stats
 <div align="start">
-  <img src="https://github-readme-stats.vercel.app/api?username=MaxTheGrandMagus&show_icons=true&theme=algolia" style="max-width: 100%;" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MaxTheGrandMagus&show_icons=true&theme=algolia&layout=compact" style="max-width: 100%;" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api?username=maxbatyrov&show_icons=true&theme=algolia" style="max-width: 100%;" height="180em" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxbatyrov&show_icons=true&theme=algolia&layout=compact" style="max-width: 100%;" height="180em" />
 </div>
 
 ### ✉️ Contacts and links
